@@ -1,0 +1,8 @@
+---
+- name: trabajar con usuarios
+  hosts: ubuntuproxysql
+
+  tasks:
+    - name: crea un usuarios
+      user:
+        name: ansible

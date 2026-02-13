@@ -1,0 +1,19 @@
+---
+- name: trabajar con usuarios
+  hosts: ubuntuproxysql
+
+  vars:
+    fichero: /tmp/test2
+
+  tasks:
+    - name: crearfichero
+      file:
+        path: "{{ fichero }}"
+        state: "touch"
+
+    - name: permisos
+      file:
+        path: "{{ fichero }}"
+        owner: ansible
+        group: ansible
+        mode: '0777'

@@ -1,0 +1,28 @@
+all:
+  hosts:
+    ubuntu24:
+  
+  children:
+    debian:
+      hosts:
+        debian1:
+        debian2:
+
+    ubuntu:
+      hosts:
+        ubuntu1:
+        ubuntu2:
+
+    Vbox:
+      hosts: 
+        ubuntuproxysql:
+
+
+    servidor_de_datos:
+      hosts:  
+        mysql:
+
+    servidor_de_aplicaciones:
+      hosts:  
+        tomcat1:
+        tomcat2:
